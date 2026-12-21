@@ -1,0 +1,34 @@
+
+name: Probar actualizacion de salidas
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Extraer salidas
+        run: python actualizar_salidas.py
+
+      - name: Guardar resultado de prueba
+        uses: actions/upload-artifact@v4
+        with:
+          name: partenze-prueba
+          path: partenze.json
+          retention-days: 7
