@@ -1,0 +1,711 @@
+{
+  "fonte": "https://www.melodiedudesert.com/nos-voyages/prochains-d%C3%A9parts/",
+  "aggiornato_utc": "2026-12-21T12:06:45.799521+00:00",
+  "partenze": [
+    {
+      "inizio": "2026-12-31",
+      "fine": "2027-01-03",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-01-04",
+      "fine": "2027-01-10",
+      "nome": "La carovana del deserto",
+      "nome_originale": "La caravane du désert",
+      "giorni": 7,
+      "giorni_trekking": 6,
+      "livello": "Intermedio",
+      "prezzo_eur": 495
+    },
+    {
+      "inizio": "2027-01-08",
+      "fine": "2027-01-12",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-01-11",
+      "fine": "2027-01-15",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-01-24",
+      "fine": "2027-01-29",
+      "nome": "Nomade del deserto",
+      "nome_originale": "Nomade du désert",
+      "giorni": 6,
+      "giorni_trekking": 4,
+      "livello": "Intermedio",
+      "prezzo_eur": 445
+    },
+    {
+      "inizio": "2027-01-25",
+      "fine": "2027-01-29",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-01-26",
+      "fine": "2027-01-29",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-01-31",
+      "fine": "2027-02-03",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-02-01",
+      "fine": "2027-02-05",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-02-03",
+      "fine": "2027-02-10",
+      "nome": "Lo spirito del deserto",
+      "nome_originale": "L'esprit du désert",
+      "giorni": 8,
+      "giorni_trekking": 7,
+      "livello": "Intermedio",
+      "prezzo_eur": 555
+    },
+    {
+      "inizio": "2027-02-06",
+      "fine": "2027-02-09",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-02-07",
+      "fine": "2027-02-11",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-02-08",
+      "fine": "2027-02-11",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-02-08",
+      "fine": "2027-02-13",
+      "nome": "Nomade del deserto",
+      "nome_originale": "Nomade du désert",
+      "giorni": 6,
+      "giorni_trekking": 4,
+      "livello": "Intermedio",
+      "prezzo_eur": 445
+    },
+    {
+      "inizio": "2027-02-09",
+      "fine": "2027-02-13",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-02-12",
+      "fine": "2027-02-15",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-02-14",
+      "fine": "2027-02-20",
+      "nome": "La carovana del deserto",
+      "nome_originale": "La caravane du désert",
+      "giorni": 7,
+      "giorni_trekking": 6,
+      "livello": "Intermedio",
+      "prezzo_eur": 495
+    },
+    {
+      "inizio": "2027-02-15",
+      "fine": "2027-02-18",
+      "nome": "Escursione nell'Erg Chegaga",
+      "nome_originale": "Escapade à l'erg Chegaga",
+      "giorni": 4,
+      "giorni_trekking": 3,
+      "livello": "Impegnativo",
+      "prezzo_eur": 395
+    },
+    {
+      "inizio": "2027-02-16",
+      "fine": "2027-02-19",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-02-16",
+      "fine": "2027-02-20",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-02-19",
+      "fine": "2027-02-22",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-02-21",
+      "fine": "2027-02-27",
+      "nome": "La carovana del deserto",
+      "nome_originale": "La caravane du désert",
+      "giorni": 7,
+      "giorni_trekking": 6,
+      "livello": "Intermedio",
+      "prezzo_eur": 495
+    },
+    {
+      "inizio": "2027-02-22",
+      "fine": "2027-02-26",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-02-23",
+      "fine": "2027-02-27",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-02-24",
+      "fine": "2027-02-27",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-02-26",
+      "fine": "2027-03-01",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-02-27",
+      "fine": "2027-03-02",
+      "nome": "Escursione nell'Erg Chegaga",
+      "nome_originale": "Escapade à l'erg Chegaga",
+      "giorni": 4,
+      "giorni_trekking": 3,
+      "livello": "Impegnativo",
+      "prezzo_eur": 395
+    },
+    {
+      "inizio": "2027-02-28",
+      "fine": "2027-03-03",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-03-01",
+      "fine": "2027-03-05",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-03-01",
+      "fine": "2027-03-07",
+      "nome": "La carovana del deserto",
+      "nome_originale": "La caravane du désert",
+      "giorni": 7,
+      "giorni_trekking": 6,
+      "livello": "Intermedio",
+      "prezzo_eur": 495
+    },
+    {
+      "inizio": "2027-03-02",
+      "fine": "2027-03-06",
+      "nome": "All'ombra del tamarisco",
+      "nome_originale": "A l'ombre du Tamaris",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Impegnativo",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-03-03",
+      "fine": "2027-03-06",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-03-07",
+      "fine": "2027-03-10",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-03-08",
+      "fine": "2027-03-15",
+      "nome": "Trekking e yoga con Jézahel",
+      "nome_originale": "Trek & Yoga Avec Jézahel -",
+      "giorni": 8,
+      "giorni_trekking": 5,
+      "livello": null,
+      "prezzo_eur": 720
+    },
+    {
+      "inizio": "2027-03-09",
+      "fine": "2027-03-13",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-03-10",
+      "fine": "2027-03-17",
+      "nome": "Lo spirito del deserto",
+      "nome_originale": "L'esprit du désert",
+      "giorni": 8,
+      "giorni_trekking": 7,
+      "livello": "Intermedio",
+      "prezzo_eur": 555
+    },
+    {
+      "inizio": "2027-03-12",
+      "fine": "2027-03-16",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-03-14",
+      "fine": "2027-03-19",
+      "nome": "Nomade del deserto",
+      "nome_originale": "Nomade du désert",
+      "giorni": 6,
+      "giorni_trekking": 4,
+      "livello": "Intermedio",
+      "prezzo_eur": 445
+    },
+    {
+      "inizio": "2027-03-15",
+      "fine": "2027-03-19",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-03-21",
+      "fine": "2027-03-24",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-03-26",
+      "fine": "2027-03-30",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-03-27",
+      "fine": "2027-03-31",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-03-28",
+      "fine": "2027-04-02",
+      "nome": "Trekking comfort nell'Erg Chegaga",
+      "nome_originale": "Trek \"erg Chegaga\" confort",
+      "giorni": 6,
+      "giorni_trekking": 4,
+      "livello": null,
+      "prezzo_eur": 765
+    },
+    {
+      "inizio": "2027-03-31",
+      "fine": "2027-04-05",
+      "nome": "Nomade del deserto",
+      "nome_originale": "Nomade du désert",
+      "giorni": 6,
+      "giorni_trekking": 4,
+      "livello": "Intermedio",
+      "prezzo_eur": 445
+    },
+    {
+      "inizio": "2027-04-03",
+      "fine": "2027-04-07",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-04-04",
+      "fine": "2027-04-07",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-04-04",
+      "fine": "2027-04-09",
+      "nome": "Nomade del deserto",
+      "nome_originale": "Nomade du désert",
+      "giorni": 6,
+      "giorni_trekking": 4,
+      "livello": "Intermedio",
+      "prezzo_eur": 445
+    },
+    {
+      "inizio": "2027-04-05",
+      "fine": "2027-04-09",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-04-10",
+      "fine": "2027-04-13",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-04-11",
+      "fine": "2027-04-16",
+      "nome": "Nomade del deserto",
+      "nome_originale": "Nomade du désert",
+      "giorni": 6,
+      "giorni_trekking": 4,
+      "livello": "Intermedio",
+      "prezzo_eur": 445
+    },
+    {
+      "inizio": "2027-04-12",
+      "fine": "2027-04-16",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-04-13",
+      "fine": "2027-04-16",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-04-13",
+      "fine": "2027-04-17",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-04-17",
+      "fine": "2027-04-21",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-04-18",
+      "fine": "2027-04-23",
+      "nome": "Nomade del deserto",
+      "nome_originale": "Nomade du désert",
+      "giorni": 6,
+      "giorni_trekking": 4,
+      "livello": "Intermedio",
+      "prezzo_eur": 445
+    },
+    {
+      "inizio": "2027-04-19",
+      "fine": "2027-04-22",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-04-20",
+      "fine": "2027-04-25",
+      "nome": "Nomade del deserto",
+      "nome_originale": "Nomade du désert",
+      "giorni": 6,
+      "giorni_trekking": 4,
+      "livello": "Intermedio",
+      "prezzo_eur": 445
+    },
+    {
+      "inizio": "2027-04-22",
+      "fine": "2027-04-26",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-04-24",
+      "fine": "2027-04-27",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-04-24",
+      "fine": "2027-04-30",
+      "nome": "La carovana del deserto",
+      "nome_originale": "La caravane du désert",
+      "giorni": 7,
+      "giorni_trekking": 6,
+      "livello": "Intermedio",
+      "prezzo_eur": 495
+    },
+    {
+      "inizio": "2027-04-26",
+      "fine": "2027-04-29",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-04-27",
+      "fine": "2027-05-01",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-04-28",
+      "fine": "2027-05-01",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-05-01",
+      "fine": "2027-05-05",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-05-01",
+      "fine": "2027-05-06",
+      "nome": "Nomade del deserto",
+      "nome_originale": "Nomade du désert",
+      "giorni": 6,
+      "giorni_trekking": 4,
+      "livello": "Intermedio",
+      "prezzo_eur": 445
+    },
+    {
+      "inizio": "2027-05-02",
+      "fine": "2027-05-05",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-05-12",
+      "fine": "2027-05-15",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-10-12",
+      "fine": "2027-10-15",
+      "nome": "Alle porte del deserto",
+      "nome_originale": "Aux portes du désert",
+      "giorni": 4,
+      "giorni_trekking": 2,
+      "livello": "Facile",
+      "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-10-21",
+      "fine": "2027-10-25",
+      "nome": "Fuga tra le dune del deserto",
+      "nome_originale": "Escapade aux dunes hurlantes",
+      "giorni": 5,
+      "giorni_trekking": 4,
+      "livello": "Facile",
+      "prezzo_eur": 390
+    },
+    {
+      "inizio": "2027-11-07",
+      "fine": "2027-11-27",
+      "nome": "Transumanza sahariana",
+      "nome_originale": "Transhumance Saharienne",
+      "giorni": 21,
+      "giorni_trekking": 20,
+      "livello": "Intermedio",
+      "prezzo_eur": 1395
+    }
+  ],
+  "nomi_da_tradurre": [],
+  "avvisi": [
+    "Livello non indicato: Trek & Yoga Avec Jézahel - 2027-03-08",
+    "Livello non indicato: Trek \"erg Chegaga\" confort 2027-03-28"
+  ]
+}
