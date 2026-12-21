@@ -23,8 +23,8 @@ TRADUZIONI = {
     "Les confins du Sahara": "Ai confini del Sahara",
     "Transhumance Saharienne": "Transumanza sahariana",
     "Trek & Yoga": "Trekking e yoga",
-    "Trek & Yoga Avec Jézahel": "Trekking e yoga con Jézahel",
-    'Trek erg Chegaga confort': "Trekking comfort nell'Erg Chegaga",
+     "Trek & Yoga Avec Jézahel -": "Trekking e yoga con Jézahel",
+    'Trek "erg Chegaga" confort': "Trekking comfort nell'Erg Chegaga",
 }
 
 LIVELLI = {
