@@ -1,6 +1,6 @@
 {
   "fonte": "https://www.melodiedudesert.com/nos-voyages/prochains-d%C3%A9parts/",
-  "aggiornato_utc": "2026-12-22T07:29:02.159389+00:00",
+  "aggiornato_utc": "2026-12-23T07:28:34.786316+00:00",
   "partenze": [
     {
       "inizio": "2026-12-31",
@@ -321,6 +321,16 @@
       "giorni_trekking": 2,
       "livello": "Facile",
       "prezzo_eur": 345
+    },
+    {
+      "inizio": "2027-03-05",
+      "fine": "2027-03-10",
+      "nome": "Nomade del deserto",
+      "nome_originale": "Nomade du désert",
+      "giorni": 6,
+      "giorni_trekking": 4,
+      "livello": "Intermedio",
+      "prezzo_eur": 445
     },
     {
       "inizio": "2027-03-07",
